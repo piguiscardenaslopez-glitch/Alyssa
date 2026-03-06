@@ -1,0 +1,168 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: radial-gradient(circle, #1a0a2e 0%, #000000 100%);
+    color: #fff;
+    font-family: 'Courier New', Courier, monospace;
+    overflow: hidden;
+}
+
+.dashboard-grid {
+    display: grid;
+    place-items: center;
+    height: 100vh;
+    width: 100vw;
+}
+
+.monitor-frame {
+    border: 10px solid #4a6b6b;
+    border-radius: 40px;
+    padding: 30px;
+    background: #0d1117;
+    box-shadow: 0 0 50px rgba(0, 255, 255, 0.2), inset 0 0 20px #000;
+    position: relative;
+    width: 420px;
+    display: flex; 
+    flex-direction: column;
+}
+
+.swag-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.img-swag {
+    max-width: 200px;
+    height: auto;
+}
+
+.title-digital {
+    font-size: 1.2rem;
+    color: #adff2f;
+    text-shadow: 0 0 5px #adff2f;
+    font-family: 'Arial Black', sans-serif;
+}
+
+.login-box {
+    border: 3px solid #6a0dad;
+    background: rgba(106, 13, 173, 0.1);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: inset 0 0 15px rgba(106, 13, 173, 0.5);
+    position: relative;
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(to bottom, #7b2cbf, #5a189a);
+    border: 2px solid #9d4edd;
+    border-radius: 8px;
+    color: white;
+    outline: none;
+    transition: border 0.3s;
+}
+
+input.error-border {
+    border: 2px solid #ff4b4b !important;
+    box-shadow: 0 0 10px #ff4b4b;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(to bottom, #ccff00 0%, #7db9e8 100%);
+    border: none;
+    border-radius: 25px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    cursor: pointer;
+    box-shadow: 0 4px #4a6b00;
+    transition: 0.2s;
+}
+
+button:active {
+    transform: translateY(4px);
+    box-shadow: 0 0px #4a6b00;
+}
+
+.monster-logo {
+    position: absolute;
+    left: -40px;
+    bottom: 20px;
+    width: 100px;
+    z-index: 5;
+}
+
+.skunk-patch {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    width: 100px;
+    z-index: 5;
+}
+
+.footer-scroll {
+    background: #000;
+    border: 1px solid #333;
+    margin-top: 20px;
+    padding: 5px;
+    overflow: hidden;
+}
+
+.marquee-text {
+    display: inline-block;
+    white-space: nowrap;
+    color: #adff2f;
+    font-size: 0.8rem;
+    animation: scroll 10s linear infinite;
+}
+
+@keyframes scroll {
+    from { transform: translateX(100%); }
+    to { transform: translateX(-100%); }
+}
+
+@media (max-width: 480px) {
+    .monitor-frame {
+        width: 90%;
+        border-radius: 20px;
+        padding: 15px;
+    }
+    
+    .monster-logo, .skunk-patch {
+        display: none;
+    }
+    
+    .title-digital { font-size: 1rem; }
+}
+ .badges {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 15px;
+        }
+
+        .badge {
+            font-size: 10px;
+            border: 1px solid #fff;
+            padding: 2px 5px;
+            background: #000;
+        }
